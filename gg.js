@@ -103,6 +103,7 @@ const gamesData = [
 {
     title: "Wordle Unlimited",
     imgSrc: "/img/gameimg/wordle.jpg",
+    thumb: "/img/thumbs/wordle.webp",
     link: LocalGameEncoder.createEncodedLink("/local games/wordle/index.html")
 },
 {
@@ -123,6 +124,7 @@ const gamesData = [
 {
     title: "Mr. Mine",
     imgSrc: "/img/gameimg/mrmine.jpg",
+    thumb: "/img/thumbs/mrmine.webp",
     link: LocalGameEncoder.createEncodedLink("/local games/mr-mine/index.html")
 },
 {
@@ -133,11 +135,13 @@ const gamesData = [
 {
     title: "OvO",
     imgSrc: "/img/gameimg/OVO.png",
+    thumb: "/img/thumbs/OVO.webp",
     link: LocalGameEncoder.createEncodedLink("/local games/ovo/index.html")
 },
 {
     title: "The Impossible Quiz",
     imgSrc: "/img/gameimg/theimpossiblequiz.png",
+    thumb: "/img/thumbs/theimpossiblequiz.webp",
     link: LocalGameEncoder.createEncodedLink("/local games/theimpossiblequiz/index.html")
 },
 {
@@ -148,6 +152,7 @@ const gamesData = [
 {
     title: "Vex 8",
     imgSrc: "/img/gameimg/vex8.png",
+    thumb: "/img/thumbs/vex8.webp",
     link: LocalGameEncoder.createEncodedLink("/local games/vex7/index.html")
 },
 {
@@ -158,16 +163,19 @@ const gamesData = [
 {
     title: "FNAF",
     imgSrc: "/img/gameimg/fnaf.png",
+    thumb: "/img/thumbs/fnaf.webp",
     link: __uv$config.prefix + __uv$config.encodeUrl("https://run3.io/popgame/fnaf/fnaf1")
 },
 {
     title: "Neon Swing",
     imgSrc: "/img/gameimg/neonswing.png",
+    thumb: "/img/thumbs/neonswing.webp",
     link: LocalGameEncoder.createEncodedLink("/local games/stickman-hook/index.html")
 },
 {
     title: "Basketball Stars",
     imgSrc: "/img/gameimg/basketballstars.png",
+    thumb: "/img/thumbs/basketballstars.webp",
     link: LocalGameEncoder.createEncodedLink("/local games/basketball-stars/index.html")
 },
 {
@@ -178,11 +186,13 @@ const gamesData = [
 {
     title: "FNAF 3",
     imgSrc: "/img/gameimg/fnaf3.webp",
+    thumb: "/img/thumbs/fnaf3.webp",
     link: LocalGameEncoder.createEncodedLink("/local games/fnaf3/index.html")
 },
 {
     title: "FNAF 4",
     imgSrc: "/img/gameimg/fnaf4.webp",
+    thumb: "/img/thumbs/fnaf4.webp",
     link: LocalGameEncoder.createEncodedLink("/local games/fnaf4/index.html")
 },
 {
@@ -208,31 +218,37 @@ const gamesData = [
 {
     title: "Drift Boss",
     imgSrc: "/img/gameimg/drift-boss1.png",
+    thumb: "/img/thumbs/drift-boss1.webp",
     link: LocalGameEncoder.createEncodedLink("/local games/drift-boss/index.html")
 },
 {
     title: "Subway Surfers",
     imgSrc: "/img/gameimg/subway-surfers.png",
+    thumb: "/img/thumbs/subway-surfers.webp",
     link: LocalGameEncoder.createEncodedLink("/local games/subway-surfers/index.html")
 },
 {
     title: "Temple Run",
     imgSrc: "/img/gameimg/templerun.png",
+    thumb: "/img/thumbs/templerun.webp",
     link: LocalGameEncoder.createEncodedLink("/local games/templerun/index.html")
 },
 {
     title: "Google Snake",
     imgSrc: "/img/gameimg/google-snake-icon-filled-256.png",
+    thumb: "/img/thumbs/google-snake-icon-filled-256.webp",
     link: LocalGameEncoder.createEncodedLink("/local games/googlesnake/index.html")
 },
 {
     title: "Drift Hunters",
     imgSrc: "/img/gameimg/drifthunters.png",
+    thumb: "/img/thumbs/drifthunters.webp",
     link: __uv$config.prefix + __uv$config.encodeUrl(LocalGameEncoder.createEncodedLink("/local games/drift-hunters-main/index.html"))
 },
 {
     title: "Ngon",
     imgSrc: "/img/gameimg/ngon_title.gif",
+    thumb: "/img/thumbs/ngon_title.webp",
     link: LocalGameEncoder.createEncodedLink("/local games/ngon/index.html")
 },
 {
@@ -453,6 +469,7 @@ const gamesData = [
     title: "Tanuki Sunset",
 
     imgSrc: "/img/gameimg/tanukisunset.png",
+    thumb: "/img/thumbs/tanukisunset.webp",
 
     link: LocalGameEncoder.createEncodedLink("/local games/tanuki-sunset-main/index.html")
 
@@ -462,6 +479,7 @@ const gamesData = [
     title: "Gun Spin",
 
     imgSrc: "/img/gameimg/gunspin.png",
+    thumb: "/img/thumbs/gunspin.webp",
 
     link: LocalGameEncoder.createEncodedLink("/local games/gun-spin/index.html")
 
@@ -3585,11 +3603,13 @@ const gamesData = [
     {
         title: "2048 Cuteness Edition",
         imgSrc: "/img/gameimg/2048cutenessedition.png",
+        thumb: "/img/thumbs/2048cutenessedition.webp",
         link: __uv$config.prefix + __uv$config.encodeUrl("https://www.hoodamath.com/mobile/games/2048-cuteness-edition/game.html")
     },
     {
         title: "2048 Game",
         imgSrc: "/img/gameimg/2048game.png",
+        thumb: "/img/thumbs/2048game.webp",
         link: __uv$config.prefix + __uv$config.encodeUrl("https://www.hoodamath.com/mobile/games/2048-game/game.html")
     },
     {
@@ -3600,6 +3620,7 @@ const gamesData = [
     {
         title: "3D Santa Run",
         imgSrc: "/img/gameimg/3dsantarun.png",
+        thumb: "/img/thumbs/3dsantarun.webp",
         link: __uv$config.prefix + __uv$config.encodeUrl("https://www.hoodamath.com/mobile/games/3d-santa-run/game.html")
     },
     {
@@ -3615,11 +3636,13 @@ const gamesData = [
     {
         title: "60 Seconds Santa Run",
         imgSrc: "/img/gameimg/60secondssantarun.png",
+        thumb: "/img/thumbs/60secondssantarun.webp",
         link: __uv$config.prefix + __uv$config.encodeUrl("https://www.hoodamath.com/mobile/games/60-seconds-santa-run/game.html")
     },
     {
         title: "67 Clicker",
         imgSrc: "/img/gameimg/67clicker.png",
+        thumb: "/img/thumbs/67clicker.webp",
         link: __uv$config.prefix + __uv$config.encodeUrl("https://www.hoodamath.com/mobile/games/67-clicker/game.html")
     },
     {
@@ -3645,31 +3668,37 @@ const gamesData = [
     {
         title: "Air Hockey",
         imgSrc: "/img/gameimg/airhockey.png",
+        thumb: "/img/thumbs/airhockey.webp",
         link: __uv$config.prefix + __uv$config.encodeUrl("https://www.hoodamath.com/mobile/games/air-hockey/game.html")
     },
     {
         title: "Algebra Run",
         imgSrc: "/img/gameimg/algebrarun.png",
+        thumb: "/img/thumbs/algebrarun.webp",
         link: __uv$config.prefix + __uv$config.encodeUrl("https://www.hoodamath.com/mobile/games/algebra-run/game.html")
     },
     {
         title: "Algebra Run Lite",
         imgSrc: "/img/gameimg/algebrarunlite.png",
+        thumb: "/img/thumbs/algebrarunlite.webp",
         link: __uv$config.prefix + __uv$config.encodeUrl("https://www.hoodamath.com/mobile/games/algebra-run-lite/game.html")
     },
     {
         title: "Algebra Run Meltdown",
         imgSrc: "/img/gameimg/algebrarunmeltdown.png",
+        thumb: "/img/thumbs/algebrarunmeltdown.webp",
         link: __uv$config.prefix + __uv$config.encodeUrl("https://www.hoodamath.com/mobile/games/algebra-run-meltdown/game.html")
     },
     {
         title: "Algebra Run Subzero",
         imgSrc: "/img/gameimg/algebrarunsubzero.png",
+        thumb: "/img/thumbs/algebrarunsubzero.webp",
         link: __uv$config.prefix + __uv$config.encodeUrl("https://www.hoodamath.com/mobile/games/algebra-run-subzero/game.html")
     },
     {
         title: "Algebra Run World Toxic Factory",
         imgSrc: "/img/gameimg/algebrarunworldtoxicfactory.png",
+        thumb: "/img/thumbs/algebrarunworldtoxicfactory.webp",
         link: __uv$config.prefix + __uv$config.encodeUrl("https://www.hoodamath.com/mobile/games/algebra-run-world-toxic-factory/game.html")
     },
     {
@@ -3885,6 +3914,7 @@ const gamesData = [
     {
         title: "Bouncing Balls",
         imgSrc: "/img/gameimg/bouncingballs.png",
+        thumb: "/img/thumbs/bouncingballs.webp",
         link: __uv$config.prefix + __uv$config.encodeUrl("https://www.hoodamath.com/mobile/games/bouncing-balls/game.html")
     },
     {
@@ -4025,6 +4055,7 @@ const gamesData = [
     {
         title: "Christmas Tree Light Up",
         imgSrc: "/img/gameimg/christmastreelightup.png",
+        thumb: "/img/thumbs/christmastreelightup.webp",
         link: __uv$config.prefix + __uv$config.encodeUrl("https://www.hoodamath.com/mobile/games/christmas-tree-light-up/game.html")
     },
     {
@@ -4085,11 +4116,13 @@ const gamesData = [
     {
         title: "Color Flip",
         imgSrc: "/img/gameimg/colorflip.png",
+        thumb: "/img/thumbs/colorflip.webp",
         link: __uv$config.prefix + __uv$config.encodeUrl("https://www.hoodamath.com/mobile/games/color-flip/game.html")
     },
     {
         title: "Combination Lock",
         imgSrc: "/img/gameimg/combinationlock.png",
+        thumb: "/img/thumbs/combinationlock.webp",
         link: __uv$config.prefix + __uv$config.encodeUrl("https://www.hoodamath.com/mobile/games/combination-lock/game.html")
     },
     {
@@ -4135,6 +4168,7 @@ const gamesData = [
     {
         title: "Dark Room",
         imgSrc: "/img/gameimg/darkroom.png",
+        thumb: "/img/thumbs/darkroom.webp",
         link: __uv$config.prefix + __uv$config.encodeUrl("https://www.hoodamath.com/mobile/games/dark-room/game.html")
     },
     {
@@ -4185,6 +4219,7 @@ const gamesData = [
     {
         title: "Dominoes",
         imgSrc: "/img/gameimg/dominoes.png",
+        thumb: "/img/thumbs/dominoes.webp",
         link: __uv$config.prefix + __uv$config.encodeUrl("https://www.hoodamath.com/mobile/games/dominoes/game.html")
     },
     {
@@ -4220,6 +4255,7 @@ const gamesData = [
     {
         title: "Dreidel Game",
         imgSrc: "/img/gameimg/dreidelgame.png",
+        thumb: "/img/thumbs/dreidelgame.webp",
         link: __uv$config.prefix + __uv$config.encodeUrl("https://www.hoodamath.com/mobile/games/dreidel-game/game.html")
     },
     {
@@ -4240,6 +4276,7 @@ const gamesData = [
     {
         title: "DuBlox",
         imgSrc: "/img/gameimg/dublox.png",
+        thumb: "/img/thumbs/dublox.webp",
         link: __uv$config.prefix + __uv$config.encodeUrl("https://www.hoodamath.com/mobile/games/dublox/game.html")
     },
     {
@@ -4310,6 +4347,7 @@ const gamesData = [
     {
         title: "Electron Dash",
         imgSrc: "/img/gameimg/electrondash.png",
+        thumb: "/img/thumbs/electrondash.webp",
         link: __uv$config.prefix + __uv$config.encodeUrl("https://www.hoodamath.com/mobile/games/electron-dash/game.html")
     },
     {
@@ -4390,6 +4428,7 @@ const gamesData = [
     {
         title: "Factor Feeder",
         imgSrc: "/img/gameimg/factorfeeder.png",
+        thumb: "/img/thumbs/factorfeeder.webp",
         link: __uv$config.prefix + __uv$config.encodeUrl("https://www.hoodamath.com/mobile/games/factor-feeder/game.html")
     },
     {
@@ -4740,11 +4779,13 @@ const gamesData = [
     {
         title: "Flappy Multiples",
         imgSrc: "/img/gameimg/flappymultiples.png",
+        thumb: "/img/thumbs/flappymultiples.webp",
         link: __uv$config.prefix + __uv$config.encodeUrl("https://www.hoodamath.com/mobile/games/flappy-multiples/game.html")
     },
     {
         title: "Flappy Reindeer",
         imgSrc: "/img/gameimg/flappyreindeer.png",
+        thumb: "/img/thumbs/flappyreindeer.webp",
         link: __uv$config.prefix + __uv$config.encodeUrl("https://www.hoodamath.com/mobile/games/flappy-reindeer/game.html")
     },
     {
@@ -4830,6 +4871,7 @@ const gamesData = [
     {
         title: "Geometry Rash",
         imgSrc: "/img/gameimg/geometryrash.png",
+        thumb: "/img/thumbs/geometryrash.webp",
         link: __uv$config.prefix + __uv$config.encodeUrl("https://www.hoodamath.com/mobile/games/geometry-rash/game.html")
     },
     {
@@ -4845,6 +4887,7 @@ const gamesData = [
     {
         title: "Gingerbread Maker",
         imgSrc: "/img/gameimg/gingerbreadmaker.png",
+        thumb: "/img/thumbs/gingerbreadmaker.webp",
         link: __uv$config.prefix + __uv$config.encodeUrl("https://www.hoodamath.com/mobile/games/gingerbread-maker/game.html")
     },
     {
@@ -4860,6 +4903,7 @@ const gamesData = [
     {
         title: "Goldburger To Go",
         imgSrc: "/img/gameimg/goldburgertogo.png",
+        thumb: "/img/thumbs/goldburgertogo.webp",
         link: __uv$config.prefix + __uv$config.encodeUrl("https://www.hoodamath.com/mobile/games/goldburger-to-go/game.html")
     },
     {
@@ -4970,6 +5014,7 @@ const gamesData = [
     {
         title: "Halloween Knife",
         imgSrc: "/img/gameimg/halloweenknife.png",
+        thumb: "/img/thumbs/halloweenknife.webp",
         link: __uv$config.prefix + __uv$config.encodeUrl("https://www.hoodamath.com/mobile/games/halloween-knife/game.html")
     },
     {
@@ -5035,6 +5080,7 @@ const gamesData = [
     {
         title: "Hockey Shootout",
         imgSrc: "/img/gameimg/hockeyshootout.png",
+        thumb: "/img/thumbs/hockeyshootout.webp",
         link: __uv$config.prefix + __uv$config.encodeUrl("https://www.hoodamath.com/mobile/games/hockey-shootout/game.html")
     },
     {
@@ -5055,6 +5101,7 @@ const gamesData = [
     {
         title: "Hooda Bridge",
         imgSrc: "/img/gameimg/hoodabridge.png",
+        thumb: "/img/thumbs/hoodabridge.webp",
         link: __uv$config.prefix + __uv$config.encodeUrl("https://www.hoodamath.com/mobile/games/hooda-bridge/game.html")
     },
     {
@@ -5490,6 +5537,7 @@ const gamesData = [
     {
         title: "Hooda Escape Fyre Festival",
         imgSrc: "/img/gameimg/hoodaescapefyrefestival.jpg",
+        thumb: "/img/thumbs/hoodaescapefyrefestival.webp",
         link: __uv$config.prefix + __uv$config.encodeUrl("https://www.hoodamath.com/mobile/games/hooda-escape-fyre-festival/game.html")
     },
     {
@@ -6535,31 +6583,37 @@ const gamesData = [
     {
         title: "Hooda Math Escape Room Albany",
         imgSrc: "/img/gameimg/hoodamathescaperoomalbany.jpg",
+        thumb: "/img/thumbs/hoodamathescaperoomalbany.webp",
         link: __uv$config.prefix + __uv$config.encodeUrl("https://www.hoodamath.com/flash/hoodamathescaperoomalbany.swf")
     },
     {
         title: "Hooda Math Escape Room Annapolis",
         imgSrc: "/img/gameimg/hoodamathescaperoomannapolis.jpg",
+        thumb: "/img/thumbs/hoodamathescaperoomannapolis.webp",
         link: __uv$config.prefix + __uv$config.encodeUrl("https://www.hoodamath.com/mobile/games/hooda-math-escape-room-annapolis/game.html")
     },
     {
         title: "Hooda Math Escape Room Atlanta",
         imgSrc: "/img/gameimg/hoodamathescaperoomatlanta.jpg",
+        thumb: "/img/thumbs/hoodamathescaperoomatlanta.webp",
         link: __uv$config.prefix + __uv$config.encodeUrl("https://www.hoodamath.com/mobile/games/hooda-math-escape-room-atlanta/game.html")
     },
     {
         title: "Hooda Math Escape Room Austin",
         imgSrc: "/img/gameimg/hoodamathescaperoomaustin.jpg",
+        thumb: "/img/thumbs/hoodamathescaperoomaustin.webp",
         link: __uv$config.prefix + __uv$config.encodeUrl("https://www.hoodamath.com/mobile/games/hooda-math-escape-room-austin/game.html")
     },
     {
         title: "Hooda Math Escape Room Baton Rouge",
         imgSrc: "/img/gameimg/hoodamathescaperoombatonrouge.jpg",
+        thumb: "/img/thumbs/hoodamathescaperoombatonrouge.webp",
         link: __uv$config.prefix + __uv$config.encodeUrl("https://www.hoodamath.com/mobile/games/hooda-math-escape-room-baton-rouge/game.html")
     },
     {
         title: "Hooda Math Escape Room Bismarck",
         imgSrc: "/img/gameimg/hoodamathescaperoombismarck.jpg",
+        thumb: "/img/thumbs/hoodamathescaperoombismarck.webp",
         link: __uv$config.prefix + __uv$config.encodeUrl("https://www.hoodamath.com/mobile/games/hooda-math-escape-room-bismarck/game.html")
     },
     {
@@ -6570,36 +6624,43 @@ const gamesData = [
     {
         title: "Hooda Math Escape Room Carson City",
         imgSrc: "/img/gameimg/hoodamathescaperoomcarsoncity.jpg",
+        thumb: "/img/thumbs/hoodamathescaperoomcarsoncity.webp",
         link: __uv$config.prefix + __uv$config.encodeUrl("https://www.hoodamath.com/mobile/games/hooda-math-escape-room-carson-city/game.html")
     },
     {
         title: "Hooda Math Escape Room Charleston",
         imgSrc: "/img/gameimg/hoodamathescaperoomcharleston.jpg",
+        thumb: "/img/thumbs/hoodamathescaperoomcharleston.webp",
         link: __uv$config.prefix + __uv$config.encodeUrl("https://www.hoodamath.com/mobile/games/hooda-math-escape-room-charleston/game.html")
     },
     {
         title: "Hooda Math Escape Room Columbus",
         imgSrc: "/img/gameimg/hoodamathescaperoomcolumbus.jpg",
+        thumb: "/img/thumbs/hoodamathescaperoomcolumbus.webp",
         link: __uv$config.prefix + __uv$config.encodeUrl("https://www.hoodamath.com/mobile/games/hooda-math-escape-room-columbus/game.html")
     },
     {
         title: "Hooda Math Escape Room Concord",
         imgSrc: "/img/gameimg/hoodamathescaperoomconcord.jpg",
+        thumb: "/img/thumbs/hoodamathescaperoomconcord.webp",
         link: __uv$config.prefix + __uv$config.encodeUrl("https://www.hoodamath.com/mobile/games/hooda-math-escape-room-concord/game.html")
     },
     {
         title: "Hooda Math Escape Room Des Moines",
         imgSrc: "/img/gameimg/hoodamathescaperoomdesmoines.jpg",
+        thumb: "/img/thumbs/hoodamathescaperoomdesmoines.webp",
         link: __uv$config.prefix + __uv$config.encodeUrl("https://www.hoodamath.com/mobile/games/hooda-math-escape-room-des-moines/game.html")
     },
     {
         title: "Hooda Math Escape Room Dover",
         imgSrc: "/img/gameimg/hoodamathescaperoomdover.jpg",
+        thumb: "/img/thumbs/hoodamathescaperoomdover.webp",
         link: __uv$config.prefix + __uv$config.encodeUrl("https://www.hoodamath.com/mobile/games/hooda-math-escape-room-dover/game.html")
     },
     {
         title: "Hooda Math Escape Room Frankfort",
         imgSrc: "/img/gameimg/hoodamathescaperoomfrankfort.jpg",
+        thumb: "/img/thumbs/hoodamathescaperoomfrankfort.webp",
         link: __uv$config.prefix + __uv$config.encodeUrl("https://www.hoodamath.com/mobile/games/hooda-math-escape-room-frankfort/game.html")
     },
     {
@@ -6610,91 +6671,109 @@ const gamesData = [
     {
         title: "Hooda Math Escape Room Harrisburg",
         imgSrc: "/img/gameimg/hoodamathescaperoomharrisburg.jpg",
+        thumb: "/img/thumbs/hoodamathescaperoomharrisburg.webp",
         link: __uv$config.prefix + __uv$config.encodeUrl("https://www.hoodamath.com/mobile/games/hooda-math-escape-room-harrisburg/game.html")
     },
     {
         title: "Hooda Math Escape Room Hartford",
         imgSrc: "/img/gameimg/hoodamathescaperoomhartford.jpg",
+        thumb: "/img/thumbs/hoodamathescaperoomhartford.webp",
         link: __uv$config.prefix + __uv$config.encodeUrl("https://www.hoodamath.com/mobile/games/hooda-math-escape-room-hartford/game.html")
     },
     {
         title: "Hooda Math Escape Room Helena",
         imgSrc: "/img/gameimg/hoodamathescaperoomhelena.jpg",
+        thumb: "/img/thumbs/hoodamathescaperoomhelena.webp",
         link: __uv$config.prefix + __uv$config.encodeUrl("https://www.hoodamath.com/mobile/games/hooda-math-escape-room-helena/game.html")
     },
     {
         title: "Hooda Math Escape Room Jefferson City",
         imgSrc: "/img/gameimg/hoodamathescaperoomjeffersoncity.jpg",
+        thumb: "/img/thumbs/hoodamathescaperoomjeffersoncity.webp",
         link: __uv$config.prefix + __uv$config.encodeUrl("https://www.hoodamath.com/mobile/games/hooda-math-escape-room-jefferson-city/game.html")
     },
     {
         title: "Hooda Math Escape Room Lansing",
         imgSrc: "/img/gameimg/hoodamathescaperoomlansing.jpg",
+        thumb: "/img/thumbs/hoodamathescaperoomlansing.webp",
         link: __uv$config.prefix + __uv$config.encodeUrl("https://www.hoodamath.com/mobile/games/hooda-math-escape-room-lansing/game.html")
     },
     {
         title: "Hooda Math Escape Room Lincoln",
         imgSrc: "/img/gameimg/hoodamathescaperoomlincoln.jpg",
+        thumb: "/img/thumbs/hoodamathescaperoomlincoln.webp",
         link: __uv$config.prefix + __uv$config.encodeUrl("https://www.hoodamath.com/mobile/games/hooda-math-escape-room-lincoln/game.html")
     },
     {
         title: "Hooda Math Escape Room Montgomery",
         imgSrc: "/img/gameimg/hoodamathescaperoommontgomery.jpg",
+        thumb: "/img/thumbs/hoodamathescaperoommontgomery.webp",
         link: __uv$config.prefix + __uv$config.encodeUrl("https://www.hoodamath.com/mobile/games/hooda-math-escape-room-montgomery/game.html")
     },
     {
         title: "Hooda Math Escape Room Montpelier",
         imgSrc: "/img/gameimg/hoodamathescaperoommontpelier.jpg",
+        thumb: "/img/thumbs/hoodamathescaperoommontpelier.webp",
         link: __uv$config.prefix + __uv$config.encodeUrl("https://www.hoodamath.com/mobile/games/hooda-math-escape-room-montpelier/game.html")
     },
     {
         title: "Hooda Math Escape Room Oklahoma City",
         imgSrc: "/img/gameimg/hoodamathescaperoomoklahomacity.jpg",
+        thumb: "/img/thumbs/hoodamathescaperoomoklahomacity.webp",
         link: __uv$config.prefix + __uv$config.encodeUrl("https://www.hoodamath.com/mobile/games/hooda-math-escape-room-oklahoma-city/game.html")
     },
     {
         title: "Hooda Math Escape Room Pierre",
         imgSrc: "/img/gameimg/hoodamathescaperoompierre.jpg",
+        thumb: "/img/thumbs/hoodamathescaperoompierre.webp",
         link: __uv$config.prefix + __uv$config.encodeUrl("https://www.hoodamath.com/mobile/games/hooda-math-escape-room-pierre/game.html")
     },
     {
         title: "Hooda Math Escape Room Providence",
         imgSrc: "/img/gameimg/hoodamathescaperoomprovidence.jpg",
+        thumb: "/img/thumbs/hoodamathescaperoomprovidence.webp",
         link: __uv$config.prefix + __uv$config.encodeUrl("https://www.hoodamath.com/mobile/games/hooda-math-escape-room-providence/game.html")
     },
     {
         title: "Hooda Math Escape Room PSL",
         imgSrc: "/img/gameimg/hoodamathescaperoompsl.jpg",
+        thumb: "/img/thumbs/hoodamathescaperoompsl.webp",
         link: __uv$config.prefix + __uv$config.encodeUrl("https://www.hoodamath.com/mobile/games/hooda-math-escape-room-psl/game.html")
     },
     {
         title: "Hooda Math Escape Room Raleigh",
         imgSrc: "/img/gameimg/hoodamathescaperoomraleigh.jpg",
+        thumb: "/img/thumbs/hoodamathescaperoomraleigh.webp",
         link: __uv$config.prefix + __uv$config.encodeUrl("https://www.hoodamath.com/mobile/games/hooda-math-escape-room-raleigh/game.html")
     },
     {
         title: "Hooda Math Escape Room Richmond",
         imgSrc: "/img/gameimg/hoodamathescaperoomrichmond.jpg",
+        thumb: "/img/thumbs/hoodamathescaperoomrichmond.webp",
         link: __uv$config.prefix + __uv$config.encodeUrl("https://www.hoodamath.com/mobile/games/hooda-math-escape-room-richmond/game.html")
     },
     {
         title: "Hooda Math Escape Room Salt Lake City",
         imgSrc: "/img/gameimg/hoodamathescaperoomsaltlakecity.jpg",
+        thumb: "/img/thumbs/hoodamathescaperoomsaltlakecity.webp",
         link: __uv$config.prefix + __uv$config.encodeUrl("https://www.hoodamath.com/mobile/games/hooda-math-escape-room-salt-lake-city/game.html")
     },
     {
         title: "Hooda Math Escape Room Springfield",
         imgSrc: "/img/gameimg/hoodamathescaperoomspringfield.jpg",
+        thumb: "/img/thumbs/hoodamathescaperoomspringfield.webp",
         link: __uv$config.prefix + __uv$config.encodeUrl("https://www.hoodamath.com/mobile/games/hooda-math-escape-room-springfield/game.html")
     },
     {
         title: "Hooda Math Escape Room St Paul",
         imgSrc: "/img/gameimg/hoodamathescaperoomstpaul.jpg",
+        thumb: "/img/thumbs/hoodamathescaperoomstpaul.webp",
         link: __uv$config.prefix + __uv$config.encodeUrl("https://www.hoodamath.com/mobile/games/hooda-math-escape-room-st-paul/game.html")
     },
     {
         title: "Hooda Math Escape Room Trenton",
         imgSrc: "/img/gameimg/hoodamathescaperoomtrenton.jpg",
+        thumb: "/img/thumbs/hoodamathescaperoomtrenton.webp",
         link: __uv$config.prefix + __uv$config.encodeUrl("https://www.hoodamath.com/mobile/games/hooda-math-escape-room-trenton/game.html")
     },
     {
@@ -6730,6 +6809,7 @@ const gamesData = [
     {
         title: "Hooda Slice It",
         imgSrc: "/img/gameimg/hoodasliceit.png",
+        thumb: "/img/thumbs/hoodasliceit.webp",
         link: __uv$config.prefix + __uv$config.encodeUrl("https://www.hoodamath.com/mobile/games/hooda-slice-it/game.html")
     },
     {
@@ -6820,6 +6900,7 @@ const gamesData = [
     {
         title: "Integer Tilt",
         imgSrc: "/img/gameimg/integertilt.png",
+        thumb: "/img/thumbs/integertilt.webp",
         link: __uv$config.prefix + __uv$config.encodeUrl("https://www.hoodamath.com/mobile/games/integer-tilt/game.html")
     },
     {
@@ -6835,6 +6916,7 @@ const gamesData = [
     {
         title: "Italian Brainrot Clicker",
         imgSrc: "/img/gameimg/italianbrainrotclicker.png",
+        thumb: "/img/thumbs/italianbrainrotclicker.webp",
         link: __uv$config.prefix + __uv$config.encodeUrl("https://www.hoodamath.com/mobile/games/italian-brainrot-clicker/game.html")
     },
     {
@@ -6880,11 +6962,13 @@ const gamesData = [
     {
         title: "Line To Bathroom",
         imgSrc: "/img/gameimg/linetobathroom.png",
+        thumb: "/img/thumbs/linetobathroom.webp",
         link: __uv$config.prefix + __uv$config.encodeUrl("https://www.hoodamath.com/mobile/games/line-to-bathroom/game.html")
     },
     {
         title: "Line To Cashier",
         imgSrc: "/img/gameimg/linetocashier.png",
+        thumb: "/img/thumbs/linetocashier.webp",
         link: __uv$config.prefix + __uv$config.encodeUrl("https://www.hoodamath.com/mobile/games/line-to-cashier/game.html")
     },
     {
@@ -6930,6 +7014,7 @@ const gamesData = [
     {
         title: "Low's Adventures 3",
         imgSrc: "/img/gameimg/lowsadventures3.png",
+        thumb: "/img/thumbs/lowsadventures3.webp",
         link: __uv$config.prefix + __uv$config.encodeUrl("https://www.hoodamath.com/mobile/games/lows-adventures-3/game.html")
     },
     {
@@ -6960,21 +7045,25 @@ const gamesData = [
     {
         title: "Math Duck",
         imgSrc: "/img/gameimg/mathduck.png",
+        thumb: "/img/thumbs/mathduck.webp",
         link: __uv$config.prefix + __uv$config.encodeUrl("https://www.hoodamath.com/mobile/games/math-duck/game.html")
     },
     {
         title: "Math Snake",
         imgSrc: "/img/gameimg/mathsnake.png",
+        thumb: "/img/thumbs/mathsnake.webp",
         link: __uv$config.prefix + __uv$config.encodeUrl("https://www.hoodamath.com/mobile/games/math-snake/game.html")
     },
     {
         title: "Math Timed Tests",
         imgSrc: "/img/gameimg/mathtimedtests.png",
+        thumb: "/img/thumbs/mathtimedtests.webp",
         link: __uv$config.prefix + __uv$config.encodeUrl("https://www.hoodamath.com/mobile/games/math-timed-tests/game.html")
     },
     {
         title: "Math Timed Tests 2",
         imgSrc: "/img/gameimg/mathtimedtests2.png",
+        thumb: "/img/thumbs/mathtimedtests2.webp",
         link: __uv$config.prefix + __uv$config.encodeUrl("https://www.hoodamath.com/mobile/games/math-timed-tests-2/game.html")
     },
     {
@@ -7040,6 +7129,7 @@ const gamesData = [
     {
         title: "Merge the Numbers",
         imgSrc: "/img/gameimg/mergethenumbers.png",
+        thumb: "/img/thumbs/mergethenumbers.webp",
         link: __uv$config.prefix + __uv$config.encodeUrl("https://www.hoodamath.com/mobile/games/merge-the-numbers/game.html")
     },
     {
@@ -7125,6 +7215,7 @@ const gamesData = [
     {
         title: "Mountain Bike Runner",
         imgSrc: "/img/gameimg/mountainbikerunner.png",
+        thumb: "/img/thumbs/mountainbikerunner.webp",
         link: __uv$config.prefix + __uv$config.encodeUrl("https://www.hoodamath.com/mobile/games/mountain-bike-runner/game.html")
     },
     {
@@ -7295,6 +7386,7 @@ const gamesData = [
     {
         title: "Oblong",
         imgSrc: "/img/gameimg/oblong.png",
+        thumb: "/img/thumbs/oblong.webp",
         link: __uv$config.prefix + __uv$config.encodeUrl("https://www.hoodamath.com/mobile/games/oblong/game.html")
     },
     {
@@ -7350,11 +7442,13 @@ const gamesData = [
     {
         title: "Parking Fury 2",
         imgSrc: "/img/gameimg/parkingfury2.png",
+        thumb: "/img/thumbs/parkingfury2.webp",
         link: __uv$config.prefix + __uv$config.encodeUrl("https://www.hoodamath.com/flash/parkingfury2.swf")
     },
     {
         title: "Parking Fury 3",
         imgSrc: "/img/gameimg/parkingfury3.png",
+        thumb: "/img/thumbs/parkingfury3.webp",
         link: __uv$config.prefix + __uv$config.encodeUrl("https://www.hoodamath.com/mobile/games/parking-fury-3/game.html")
     },
     {
@@ -7420,6 +7514,7 @@ const gamesData = [
     {
         title: "PiMon",
         imgSrc: "/img/gameimg/pimon.png",
+        thumb: "/img/thumbs/pimon.webp",
         link: __uv$config.prefix + __uv$config.encodeUrl("https://www.hoodamath.com/mobile/games/pimon/game.html")
     },
     {
@@ -7465,6 +7560,7 @@ const gamesData = [
     {
         title: "Popsicle Clicker",
         imgSrc: "/img/gameimg/popsicleclicker.png",
+        thumb: "/img/thumbs/popsicleclicker.webp",
         link: __uv$config.prefix + __uv$config.encodeUrl("https://www.hoodamath.com/mobile/games/popsicle-clicker/game.html")
     },
     {
@@ -7475,6 +7571,7 @@ const gamesData = [
     {
         title: "Princess Math",
         imgSrc: "/img/gameimg/princessmath.png",
+        thumb: "/img/thumbs/princessmath.webp",
         link: __uv$config.prefix + __uv$config.encodeUrl("https://www.hoodamath.com/mobile/games/princess-math/game.html")
     },
     {
@@ -7490,6 +7587,7 @@ const gamesData = [
     {
         title: "Pumpkin Remover",
         imgSrc: "/img/gameimg/pumpkinremover.png",
+        thumb: "/img/thumbs/pumpkinremover.webp",
         link: __uv$config.prefix + __uv$config.encodeUrl("https://flash.hoodamath.com/flash/pumpkinremover.swf")
     },
     {
@@ -7505,6 +7603,7 @@ const gamesData = [
     {
         title: "Puppet Hockey",
         imgSrc: "/img/gameimg/puppethockey.png",
+        thumb: "/img/thumbs/puppethockey.webp",
         link: __uv$config.prefix + __uv$config.encodeUrl("https://www.hoodamath.com/mobile/games/puppet-hockey/game.html")
     },
     {
@@ -7600,6 +7699,7 @@ const gamesData = [
     {
         title: "Reversi",
         imgSrc: "/img/gameimg/reversi.png",
+        thumb: "/img/thumbs/reversi.webp",
         link: __uv$config.prefix + __uv$config.encodeUrl("https://www.hoodamath.com/mobile/games/reversi/game.html")
     },
     {
@@ -7625,6 +7725,7 @@ const gamesData = [
     {
         title: "Rolling Ball 3D",
         imgSrc: "/img/gameimg/rollingball3d.png",
+        thumb: "/img/thumbs/rollingball3d.webp",
         link: __uv$config.prefix + __uv$config.encodeUrl("https://www.hoodamath.com/mobile/games/rolling-ball-3d/game.html")
     },
     {
@@ -7645,6 +7746,7 @@ const gamesData = [
     {
         title: "Sand Grid",
         imgSrc: "/img/gameimg/sandgrid.png",
+        thumb: "/img/thumbs/sandgrid.webp",
         link: __uv$config.prefix + __uv$config.encodeUrl("https://www.hoodamath.com/mobile/games/sand-grid/game.html")
     },
     {
@@ -7655,11 +7757,13 @@ const gamesData = [
     {
         title: "Santa Run 2",
         imgSrc: "/img/gameimg/santarun2.png",
+        thumb: "/img/thumbs/santarun2.webp",
         link: __uv$config.prefix + __uv$config.encodeUrl("https://www.hoodamath.com/mobile/games/santa-run-2/game.html")
     },
     {
         title: "Santa Run 3",
         imgSrc: "/img/gameimg/santarun3.png",
+        thumb: "/img/thumbs/santarun3.webp",
         link: __uv$config.prefix + __uv$config.encodeUrl("https://www.hoodamath.com/mobile/games/santa-run-3/game.html")
     },
     {
@@ -7710,6 +7814,7 @@ const gamesData = [
     {
         title: "Skater Math",
         imgSrc: "/img/gameimg/skatermath.png",
+        thumb: "/img/thumbs/skatermath.webp",
         link: __uv$config.prefix + __uv$config.encodeUrl("https://www.hoodamath.com/mobile/games/skater-math/game.html")
     },
     {
@@ -7720,6 +7825,7 @@ const gamesData = [
     {
         title: "Ski Slopes",
         imgSrc: "/img/gameimg/skislopes.png",
+        thumb: "/img/thumbs/skislopes.webp",
         link: __uv$config.prefix + __uv$config.encodeUrl("https://www.hoodamath.com/mobile/games/ski-slopes/game.html")
     },
     {
@@ -7730,6 +7836,7 @@ const gamesData = [
     {
         title: "Slalom Ski",
         imgSrc: "/img/gameimg/slalomski.png",
+        thumb: "/img/thumbs/slalomski.webp",
         link: __uv$config.prefix + __uv$config.encodeUrl("https://www.hoodamath.com/mobile/games/slalom-ski/game.html")
     },
     {
@@ -7740,6 +7847,7 @@ const gamesData = [
     {
         title: "Slither Math",
         imgSrc: "/img/gameimg/slithermath.png",
+        thumb: "/img/thumbs/slithermath.webp",
         link: __uv$config.prefix + __uv$config.encodeUrl("https://www.hoodamath.com/mobile/games/slither-math/game.html")
     },
     {
@@ -7790,6 +7898,7 @@ const gamesData = [
     {
         title: "Snowball Fort Escape",
         imgSrc: "/img/gameimg/snowballfortescape.jpg",
+        thumb: "/img/thumbs/snowballfortescape.webp",
         link: __uv$config.prefix + __uv$config.encodeUrl("https://www.hoodamath.com/mobile/games/snowball-fort-escape/game.html")
     },
     {
@@ -7805,11 +7914,13 @@ const gamesData = [
     {
         title: "Soccer Star",
         imgSrc: "/img/gameimg/soccerstar.png",
+        thumb: "/img/thumbs/soccerstar.webp",
         link: __uv$config.prefix + __uv$config.encodeUrl("https://www.hoodamath.com/mobile/games/soccer-star/game.html")
     },
     {
         title: "Soflo Wheelie Life",
         imgSrc: "/img/gameimg/soflowheelielife.png",
+        thumb: "/img/thumbs/soflowheelielife.webp",
         link: __uv$config.prefix + __uv$config.encodeUrl("https://www.hoodamath.com/mobile/games/soflo-wheelie-life/game.html")
     },
     {
@@ -7890,6 +8001,7 @@ const gamesData = [
     {
         title: "Sudoku",
         imgSrc: "/img/gameimg/sudoku.png",
+        thumb: "/img/thumbs/sudoku.webp",
         link: __uv$config.prefix + __uv$config.encodeUrl("https://www.hoodamath.com/mobile/games/sudoku/game.html")
     },
     {
@@ -7915,6 +8027,7 @@ const gamesData = [
     {
         title: "Super Santa Kicker",
         imgSrc: "/img/gameimg/supersantakicker.png",
+        thumb: "/img/thumbs/supersantakicker.webp",
         link: __uv$config.prefix + __uv$config.encodeUrl("https://www.hoodamath.com/mobile/games/super-santa-kicker/game.html")
     },
     {
@@ -7935,6 +8048,7 @@ const gamesData = [
     {
         title: "Swing Monkey",
         imgSrc: "/img/gameimg/swingmonkey.png",
+        thumb: "/img/thumbs/swingmonkey.webp",
         link: __uv$config.prefix + __uv$config.encodeUrl("https://www.hoodamath.com/mobile/games/swing-monkey/game.html")
     },
     {
@@ -7955,6 +8069,7 @@ const gamesData = [
     {
         title: "Target SOE",
         imgSrc: "/img/gameimg/targetsoe.png",
+        thumb: "/img/thumbs/targetsoe.webp",
         link: __uv$config.prefix + __uv$config.encodeUrl("https://www.hoodamath.com/mobile/games/target-soe/game.html")
     },
     {
@@ -8020,6 +8135,7 @@ const gamesData = [
     {
         title: "Touchdown Rush",
         imgSrc: "/img/gameimg/touchdownrush.png",
+        thumb: "/img/thumbs/touchdownrush.webp",
         link: __uv$config.prefix + __uv$config.encodeUrl("https://www.hoodamath.com/mobile/games/touchdown-rush/game.html")
     },
     {
@@ -8035,11 +8151,13 @@ const gamesData = [
     {
         title: "Transformation Golf",
         imgSrc: "/img/gameimg/transformationgolf.png",
+        thumb: "/img/thumbs/transformationgolf.webp",
         link: __uv$config.prefix + __uv$config.encodeUrl("https://www.hoodamath.com/mobile/games/transformation-golf/game.html")
     },
     {
         title: "Transformation Golf 2",
         imgSrc: "/img/gameimg/transformationgolf2.jpg",
+        thumb: "/img/thumbs/transformationgolf2.webp",
         link: __uv$config.prefix + __uv$config.encodeUrl("https://www.hoodamath.com/mobile/games/transformation-golf-2/game.html")
     },
     {
@@ -8055,6 +8173,7 @@ const gamesData = [
     {
         title: "Trick or Suite",
         imgSrc: "/img/gameimg/trickorsuite.png",
+        thumb: "/img/thumbs/trickorsuite.webp",
         link: __uv$config.prefix + __uv$config.encodeUrl("https://www.hoodamath.com/flash/trickorsuite.swf")
     },
     {
@@ -8075,6 +8194,7 @@ const gamesData = [
     {
         title: "Turkey Fling",
         imgSrc: "/img/gameimg/turkeyfling.png",
+        thumb: "/img/thumbs/turkeyfling.webp",
         link: __uv$config.prefix + __uv$config.encodeUrl("https://www.hoodamath.com/mobile/games/turkey-fling/game.html")
     },
     {
