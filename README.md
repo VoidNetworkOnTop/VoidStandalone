@@ -86,7 +86,7 @@ Look for `CONFIG` in `index.html`:
 
 > **Forking this?** The analytics ID came with the original project. Replace it or turn it off, otherwise your visitor stats go to that account.
 
-The game server's own scripts (footer, settings, announcements, visit tracking) are loaded at the bottom of `index.html`. Remove a line there to drop one.
+The game server's own scripts (footer, announcements, visit tracking) are loaded at the bottom of `index.html`. Remove a line there to drop one.
 
 ## Tools
 

@@ -488,17 +488,6 @@ function gameUrl(link) {
   return new URL(url, `${BACKEND}/`).href;
 }
 
-// Covers load with a plain <img>, which also fails on a "site not found" page.
-function serverIsUp() {
-  const loads = (path) => new Promise((resolve, reject) => {
-    const img = new Image();
-    img.onload = resolve;
-    img.onerror = reject;
-    img.src = BACKEND + path;
-  });
-  return Promise.any([loads('/img/logo.png'), loads('/onlylocal/covers/0.png')]).then(() => true, () => false);
-}
-
 /* --------------------------------------------------------------------- Stats */
 
 const stats = { ratings: {}, plays: {}, popular: [], ready: false };
@@ -807,7 +796,6 @@ async function start() {
   }
 
   games = catalog.map(prepare);
-  serverIsUp().then((up) => { $('offline').hidden = up; });
   if (!['All', 'Favourites', ...CATEGORIES.map(([label]) => label)].includes(state.category)) state.category = 'All';
   $('search').value = state.query;
   $('sort').value = state.sort;
@@ -830,14 +818,14 @@ async function start() {
 start();
 </script>
 
-<!-- The game server's own extras: visit stats, saves, footer dock, settings, announcements. -->
+<!-- The game server's own extras: visit stats, saves, footer dock, announcements. -->
 <script defer src="https://study-practice-hub.web.app/s/script.js" data-website-id="b9510d8e-e1e5-4dff-ad86-297ebece5574"></script>
 <script defer src="https://study-practice-hub.web.app/assets/js/safari-compat.js"></script>
 <script defer src="https://study-practice-hub.web.app/assets/js/save-code.js"></script>
 <script defer src="https://study-practice-hub.web.app/lib/pf.js"></script>
 <script type="module" src="https://study-practice-hub.web.app/popup-listener.js"></script>
-<script defer src="https://study-practice-hub.web.app/assets/footer/footer.js"></script>
-<script defer src="https://study-practice-hub.web.app/assets/js/settings.js"></script>
+<!-- If this one can't load, the server is down or blocked, so show the warning. -->
+<script defer src="https://study-practice-hub.web.app/assets/footer/footer.js" onerror="document.getElementById('offline').hidden = false"></script>
 <script defer src="https://study-practice-hub.web.app/assets/js/blank.js"></script>
 </body>
 </html>
