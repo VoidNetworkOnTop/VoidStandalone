@@ -3,23 +3,23 @@
 <head>
 <meta charset="UTF-8">
 <!--
-  The game server. Every "/..." path that isn't in this repo is served from here.
+  The game server. It hosts about 780 of the games and 630 covers. The rest live elsewhere.
   To change it everywhere at once: node tools/set-backend.mjs https://your-server.example
 -->
-<base href="https://study-practice-hub-9-12.web.app/">
+<base href="https://study-practice-hub.web.app/">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="referrer" content="no-referrer-when-downgrade">
 <meta name="color-scheme" content="dark">
 <meta name="theme-color" content="#0b0b0c">
 <title>Void Network - Game Library</title>
 <meta name="description" content="Browse, search and play over 1,700 free browser games on Void Network. No downloads.">
-<link rel="canonical" href="https://study-practice-hub-9-12.web.app/g.html">
+<link rel="canonical" href="https://study-practice-hub.web.app/g.html">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%230b0b0c'/%3E%3Ccircle cx='16' cy='16' r='8' fill='none' stroke='%23ffc83d' stroke-width='5'/%3E%3C/svg%3E">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Void Network">
 <meta property="og:title" content="Void Network - Game Library">
 <meta property="og:description" content="Browse, search and play over 1,700 free browser games. No downloads.">
-<meta property="og:image" content="https://study-practice-hub-9-12.web.app/img/vnbannerv5.png">
+<meta property="og:image" content="https://study-practice-hub.web.app/img/vnbannerv5.png">
 <meta name="twitter:card" content="summary_large_image">
 
 <script>
@@ -34,8 +34,6 @@ document.documentElement.innerHTML='<head><meta charset="UTF-8"><meta name="view
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Rubik:wght@400;500;600;700&display=swap" rel="stylesheet">
-<!-- Theme used by the server's own footer and settings widgets. Ours comes after, so it wins. -->
-<link rel="stylesheet" href="https://study-practice-hub-9-12.web.app/assets/css/matte-theme.css">
 
 <style>
   :root {
@@ -268,17 +266,14 @@ document.documentElement.innerHTML='<head><meta charset="UTF-8"><meta name="view
       </button>
     </div>
   </header>
-  <nav class="chips" id="chips" aria-label="Categories"></nav>
+  <!-- Not a <nav>: the server's footer script hides every <nav> and <footer> on the page. -->
+  <div class="chips" id="chips" role="group" aria-label="Categories"></div>
 
   <div class="page">
     <main>
       <div class="notice warn" id="offline" hidden>
-        <p>The game server isn't responding, so games may not open right now.</p>
+        <p>The game server isn't responding, so some games won't open right now.</p>
         <button class="btn" id="reload" type="button">Reload</button>
-      </div>
-      <div class="notice" id="tip" hidden>
-        <p>If a game shows a 404, go back and open it again. It usually loads the second time.</p>
-        <button class="btn" id="tipClose" type="button">Got it</button>
       </div>
 
       <div id="shelves" hidden></div>
@@ -311,11 +306,6 @@ document.documentElement.innerHTML='<head><meta charset="UTF-8"><meta name="view
     </main>
   </div>
 </div>
-
-<!-- These three define how game links are built, so they have to run before the library does. -->
-<script defer src="https://study-practice-hub-9-12.web.app/~r/7/bundle.js"></script>
-<script defer src="https://study-practice-hub-9-12.web.app/~r/7/config.js"></script>
-<script defer src="https://study-practice-hub-9-12.web.app/assets/local-game-encoder.js"></script>
 
 <script type="module">
 /* ------------------------------------------------------------------ Settings */
@@ -439,10 +429,9 @@ function search(games, query) {
 
 /* ------------------------------------------------------------------- Catalog */
 
-const serverReady = typeof window.__uv$config !== 'undefined' && typeof window.LocalGameEncoder !== 'undefined';
-// gg.js reads this global while loading and would throw without it. With a dead server
-// the links won't work either way, but at least the library still shows.
-window.__uv$config ??= { prefix: '/', encodeUrl: encodeURIComponent };
+// gg.js wraps many links in calls to the original project's web proxy, which no longer responds,
+// so these stand-ins hand the plain address back and games open directly.
+window.__uv$config = { prefix: '', encodeUrl: (url) => url };
 
 let assetRoot = null;
 
@@ -469,7 +458,7 @@ function prepare(raw, index) {
     joined: words.join(''),
     initials: words.map((word) => word[0]).join(''),
     key: raw.title, // the server stores ratings and plays under the untouched title
-    link: raw.link,
+    url: gameUrl(raw.link),
     covers: coverSources(raw),
     categories: CATEGORIES.filter(([, pattern]) => pattern.test(name)).map(([label]) => label),
   };
@@ -488,15 +477,26 @@ function coverSources({ imgSrc, thumb }) {
   return sources;
 }
 
-// The address format view.html on the server expects.
-function playUrl(game) {
-  // btoa() throws on anything outside Latin-1, and a few titles have curly quotes or Japanese.
-  const title = /[^\0-\xff]/.test(game.key)
-    ? btoa(String.fromCharCode(...new TextEncoder().encode(game.key)))
-    : btoa(game.key);
-  const query = `game=${encodeURIComponent(game.link)}&title=${title}`;
-  if (!game.link.startsWith('/reading/')) return `${BACKEND}/view.html?${query}`;
-  return `${BACKEND}/view.html?${btoa(query).replace(/\+/g, '-').replace(/\//g, '_').replace(/=+$/, '')}`;
+function gameUrl(link) {
+  const url = link
+    .replace('__SCRAMJET__', '')
+    // Browsers can't open .swf files. Hooda Math has revived many of its Flash games (not all)
+    // on their own pages, so link there.
+    .replace(/^https:\/\/(?:www|flash)\.hoodamath\.com\/flash\/(.+)\.swf$/, 'https://www.hoodamath.com/games/$1.html')
+    // Another address of the original project, which didn't respond when checked.
+    .replace('https://void.radio.am/', '/');
+  return new URL(url, `${BACKEND}/`).href;
+}
+
+// Covers load with a plain <img>, which also fails on a "site not found" page.
+function serverIsUp() {
+  const loads = (path) => new Promise((resolve, reject) => {
+    const img = new Image();
+    img.onload = resolve;
+    img.onerror = reject;
+    img.src = BACKEND + path;
+  });
+  return Promise.any([loads('/img/logo.png'), loads('/onlylocal/covers/0.png')]).then(() => true, () => false);
 }
 
 /* --------------------------------------------------------------------- Stats */
@@ -590,7 +590,7 @@ function card(game) {
     cover.append(img);
   }
 
-  const link = el('a', { href: playUrl(game) }, cover,
+  const link = el('a', { href: game.url }, cover,
     el('span', { className: 'name', textContent: game.name }),
     el('span', { className: 'meta', textContent: metaText(game) }));
   link.addEventListener('click', () => remember(game));
@@ -766,7 +766,7 @@ function bindEvents() {
     if (!pool.length) return;
     const game = pool[Math.floor(Math.random() * pool.length)];
     remember(game);
-    location.href = playUrl(game);
+    location.href = game.url;
   });
   new IntersectionObserver((entries) => {
     if (entries.some((entry) => entry.isIntersecting) && shown && shown < visible.length) showMore();
@@ -807,11 +807,7 @@ async function start() {
   }
 
   games = catalog.map(prepare);
-  $('offline').hidden = serverReady;
-  if (!store.text('firstVisit') && serverReady) {
-    $('tip').hidden = false;
-    $('tipClose').addEventListener('click', () => { $('tip').hidden = true; store.set('firstVisit', 'true'); });
-  }
+  serverIsUp().then((up) => { $('offline').hidden = up; });
   if (!['All', 'Favourites', ...CATEGORIES.map(([label]) => label)].includes(state.category)) state.category = 'All';
   $('search').value = state.query;
   $('sort').value = state.sort;
@@ -834,25 +830,14 @@ async function start() {
 start();
 </script>
 
-<!-- The rest of the game server's own scripts: saves, settings, footer dock, popups, tracking. -->
-<script defer src="https://study-practice-hub-9-12.web.app/s/script.js" data-website-id="b9510d8e-e1e5-4dff-ad86-297ebece5574"></script>
-<script defer src="https://study-practice-hub-9-12.web.app/assets/js/safari-compat.js"></script>
-<script defer src="https://study-practice-hub-9-12.web.app/lib/register-sw.js"></script>
-<script defer src="https://study-practice-hub-9-12.web.app/assets/js/save-code.js"></script>
-<script defer src="https://study-practice-hub-9-12.web.app/assets/js/scramjet-preload.js"></script>
-<script defer src="https://study-practice-hub-9-12.web.app/lib/pf.js"></script>
-<script type="module" src="https://study-practice-hub-9-12.web.app/popup-listener.js"></script>
-<script defer src="https://study-practice-hub-9-12.web.app/game-tracking.js"></script>
-<script defer src="https://study-practice-hub-9-12.web.app/assets/footer/footer.js"></script>
-<script defer src="https://study-practice-hub-9-12.web.app/assets/js/settings.js"></script>
-<script defer src="https://study-practice-hub-9-12.web.app/assets/js/blank.js"></script>
-<script defer src="https://study-practice-hub-9-12.web.app/assets/js/wilway-popup.js"></script>
-<script>
-  document.addEventListener('DOMContentLoaded', () => {
-    if ('serviceWorker' in navigator && typeof registerSW === 'function') {
-      registerSW().catch((error) => console.warn('Service worker not registered:', error.message));
-    }
-  });
-</script>
+<!-- The game server's own extras: visit stats, saves, footer dock, settings, announcements. -->
+<script defer src="https://study-practice-hub.web.app/s/script.js" data-website-id="b9510d8e-e1e5-4dff-ad86-297ebece5574"></script>
+<script defer src="https://study-practice-hub.web.app/assets/js/safari-compat.js"></script>
+<script defer src="https://study-practice-hub.web.app/assets/js/save-code.js"></script>
+<script defer src="https://study-practice-hub.web.app/lib/pf.js"></script>
+<script type="module" src="https://study-practice-hub.web.app/popup-listener.js"></script>
+<script defer src="https://study-practice-hub.web.app/assets/footer/footer.js"></script>
+<script defer src="https://study-practice-hub.web.app/assets/js/settings.js"></script>
+<script defer src="https://study-practice-hub.web.app/assets/js/blank.js"></script>
 </body>
 </html>
